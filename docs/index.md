@@ -58,7 +58,7 @@ A working list, kept by hand. Most of these run on one small server I look after
 
 | Name | What it is | Status |
 |---|---|---|
-| [ReachCare.com](https://reachcare.com){:target="_blank" rel="noopener"} (also .net, .org, .co, .health) | Five matching names for the care-navigation idea | For sale, starting at $35,000 for all five |
+| [ReachCare.com](https://reachcare.com){:target="_blank" rel="noopener"} (also .net, .org, .co, .health) | Five matching names for the care-navigation idea | For sale, starting at $49,000 for all five |
 
 ### Landing pages and holding pages
 
